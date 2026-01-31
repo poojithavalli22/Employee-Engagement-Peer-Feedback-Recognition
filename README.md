@@ -42,4 +42,4 @@ This project is a custom **ServiceNow application** designed to improve employee
 ---
 
 ✅ Conclusion 
-This project demonstrates the development of a custom ServiceNow application to enhance employee engagement through peer feedback and recognition. By leveraging custom tables, Business Rules, Flow Designer, role-based access control, and real-time notifications, the application ensures secure, automated, and efficient feedback management. The solution provides valuable insights for HR teams through reports and dashboards, making it a scalable and practical enterprise use case.
+- This project demonstrates the development of a custom ServiceNow application to enhance employee engagement through peer feedback and recognition. By leveraging custom tables, Business Rules, Flow Designer, role-based access control, and real-time notifications, the application ensures secure, automated, and efficient feedback management. The solution provides valuable insights for HR teams through reports and dashboards, making it a scalable and practical enterprise use case.
